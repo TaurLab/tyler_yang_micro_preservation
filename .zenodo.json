@@ -1,0 +1,17 @@
+{
+  "title": "Code and processed data for: High-resolution assessment of fecal microbiome integrity across practical storage conditions and extreme treatments",
+  "description": "R code and processed data (phyloseq objects, 16S qPCR tables) that reproduce every figure, table and text-only number of the paper (Scientific Reports). Raw reads: NCBI SRA BioProject PRJNA1517781.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Yang, Tyler", "affiliation": "Memorial Sloan Kettering Cancer Center; Stanford University"},
+    {"name": "Jaun, Minsu", "affiliation": "Memorial Sloan Kettering Cancer Center"},
+    {"name": "Haber, Jennifer", "affiliation": "Memorial Sloan Kettering Cancer Center"},
+    {"name": "Molina, Ariel", "affiliation": "Memorial Sloan Kettering Cancer Center"},
+    {"name": "Taur, Ying", "affiliation": "Memorial Sloan Kettering Cancer Center"}
+  ],
+  "keywords": ["microbiome", "fecal sample preservation", "16S rRNA gene sequencing", "amplicon sequence variants", "qPCR"],
+  "related_identifiers": [
+    {"identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1517781", "relation": "isSupplementTo", "resource_type": "dataset"}
+  ]
+}

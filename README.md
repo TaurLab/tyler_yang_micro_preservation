@@ -2,7 +2,7 @@
 
 Code and processed data for:
 
-> Yang T, ..., Taur Y. *High-resolution assessment of fecal microbiome integrity across practical storage conditions
+> Yang T, Jaun M, Haber J, Molina A, Taur Y. *High-resolution assessment of fecal microbiome integrity across practical storage conditions
 > and extreme treatments.* Scientific Reports (under revision).
 
 Stool from one donor (one specimen per experiment, collected about a year apart) was split into aliquots and profiled by 16S rRNA gene sequencing (V4–V5, DADA2 amplicon sequence
